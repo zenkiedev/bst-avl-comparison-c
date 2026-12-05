@@ -1,10 +1,20 @@
 # EP2
 
-Estrutura do programa:
-Criei uma estrutura de nó que é compartilhada entre os dois tipos de árvores, em seguida criei as funções para inserir, calcular altura e fator de balanceamento e por fim criei a função que gera o vetor de números aleatórios.
-Criei nessa ordem pois era o que fazia sentido na minha cabeça.
+Comparação de árvore binária de busca (BST) e árvore AVL em C: inserção, altura e fator de balanceamento.
 
-Garanti que os elementos gerados são distintos multiplicando a possibilidade de números por 3 (poderia ser qualquer valor no lugar do 3), e a cada número gerado verificando se ele já existe no vetor.
+EP-2 de Estrutura de Dados — Bacharelado em Ciência da Computação, Senac Santo Amaro.
 
-Apesar de teoricamente a árvore de busca binária ser mais rápida para inserir, a diferença de velocidade entre as duas nem é tão grande no caso geral, e pra mim isso é uma vantagem para usar as árvores AVL, porque ela mantém uma altura média bem menor se comparada com a BST (depende da "sorte" também, já que os números são aleatórios no caso), o que faz com que seja interessante implementar a árvore AVL pelo benefício da velocidade de busca (por ter a altura menor).
-Achei um estudo interessante.
+## Objetivo
+
+Comparar a BST e a AVL no mesmo cenário: inserir os mesmos números aleatórios nas duas árvores e medir a altura de cada uma. A AVL mantém a altura menor, então a busca nela tende a ser mais rápida.
+
+## Estrutura do programa
+
+Uma estrutura de nó é compartilhada entre os dois tipos de árvore. As funções inserem elementos, calculam a altura e o fator de balanceamento, e uma função gera o vetor de números aleatórios. Os números gerados são distintos: a faixa de números possíveis é 3 vezes o tamanho do vetor, e cada número gerado é verificado contra os que já existem no vetor.
+
+## Como compilar e rodar
+
+```
+gcc main.c arvore.c -o ep2
+./ep2
+```
